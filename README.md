@@ -32,6 +32,10 @@ Settings and the filename index are stored locally in `data.json`. Persistent st
 
 [Structure history](docs/structure-history.md) · [Panel shortcuts](docs/panel-shortcuts.md)
 
+## Related reading
+
+Mandala Grid (desktop development build) — [My Obsidian Morning Journal, Yesterday Beside Today](https://duskpan.com/blog/obsidian-morning-journal/?utm_source=github&utm_medium=referral&utm_campaign=zettel_outline&utm_content=readme)
+
 ## License
 
 [MIT](LICENSE) © Dusk (panAtGitHub).
@@ -50,6 +54,10 @@ Settings and the filename index are stored locally in `data.json`. Persistent st
 默认文件名：标题+100、子标题+100-1、孙标题+100-1-3。数字每段最多四位，层级数不限；数字排序会把 2 放在 10 前面。可在设置中选择 ID 前置或后置，并配置标题分隔符和数字段分隔符。两种分隔符须为不同的非数字单字符。
 
 通过左侧树图标或命令面板打开 Zettel Outline，默认位于右侧边栏。普通点击打开笔记，桌面端 Ctrl/Cmd 点击新标签打开。提供虚拟列表、索引缓存、文件变更增量更新、ID 冲突与忽略原因提示，以及中英文界面。
+
+## 相关阅读
+
+Mandala Grid 桌面开发版的日计划双窗格 — [用 Obsidian 写晨间日记，为什么我把昨天和今天放在一起？](https://duskpan.com/zh/blog/obsidian-morning-journal/?utm_source=github&utm_medium=referral&utm_campaign=zettel_outline&utm_content=readme)
 
 ## 开发
 
