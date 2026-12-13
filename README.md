@@ -34,7 +34,7 @@ Settings and the filename index are stored locally in `data.json`. Persistent st
 
 ## Related reading
 
-Mandala Grid (desktop development build) — [My Obsidian Morning Journal, Yesterday Beside Today](https://duskpan.com/blog/obsidian-morning-journal/?utm_source=github&utm_medium=referral&utm_campaign=zettel_outline&utm_content=readme)
+Mandala Grid 1.2.24 (desktop) — [My Obsidian Morning Journal, Yesterday Beside Today](https://duskpan.com/blog/obsidian-morning-journal/?utm_source=github&utm_medium=referral&utm_campaign=zettel_outline&utm_content=readme)
 
 ## License
 
@@ -57,7 +57,7 @@ Mandala Grid (desktop development build) — [My Obsidian Morning Journal, Yeste
 
 ## 相关阅读
 
-Mandala Grid 桌面开发版的日计划双窗格 — [用 Obsidian 写晨间日记，为什么我把昨天和今天放在一起？](https://duskpan.com/zh/blog/obsidian-morning-journal/?utm_source=github&utm_medium=referral&utm_campaign=zettel_outline&utm_content=readme)
+Mandala Grid 1.2.24 的桌面日计划双窗格 — [用 Obsidian 写晨间日记，为什么我把昨天和今天放在一起？](https://duskpan.com/zh/blog/obsidian-morning-journal/?utm_source=github&utm_medium=referral&utm_campaign=zettel_outline&utm_content=readme)
 
 ## 开发
 
